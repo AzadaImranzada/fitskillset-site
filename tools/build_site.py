@@ -82,7 +82,7 @@ page('privacy/index.html', 'SkillSet privacy policy', f"""
 <ul>
 <li><b>Your email address</b>, to sign you in and to send password reset codes.</li>
 <li><b>Your password</b>, stored only in scrambled (hashed) form. We can't read it.</li>
-<li><b>Your SkillSet data</b>, backed up so you can use it on another phone: workouts and exercises, food and drink you log, your own foods and recipes, body weight and measurements, water, goals, and the profile details you enter (such as sex, age, height and activity level), plus your app settings.</li>
+<li><b>Your SkillSet data</b>, backed up so you can use it on another phone: workouts and exercises, food and drink you log, your own foods and recipes, body weight and measurements, water, goals, and the profile details you enter (such as your first name if you give one, sex, age, height, body fat estimate and activity level), plus your app settings.</li>
 </ul>
 <p>Some of this is health data. We store it only because you choose to create an account, and you can delete it at any time (see below).</p>
 
